@@ -11,3 +11,5 @@
 ![Moranguinho e sua turma - newest 2](https://github.com/user-attachments/assets/db2d6561-acb8-4067-8408-832d6b63dc31)
 ![moranguinho e gotinha de limão](https://github.com/user-attachments/assets/72812445-6c6e-4c08-b4ea-2dcb1e9d4406)
 ![Nova Moranguinho  e sua turma](https://github.com/user-attachments/assets/1ebfe266-caf0-4689-8441-180e5b1f5a61)
+![images](https://github.com/user-attachments/assets/8f562b9b-5359-4b4b-985c-a4a0c08f3fbd)
+![images](https://github.com/user-attachments/assets/d650406a-37ea-4beb-90ed-3ca0bb7ee612)
